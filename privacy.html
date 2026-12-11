@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
@@ -13,17 +13,26 @@
     <h1>Política de privacidade</h1>
     <p class="lead">Esta política explica como o Sleepy Eepy usa dados ao gerar arquivos localmente e quando você conecta o YouTube.</p>
 
-    <h2>Dados da Conta do Google</h2>
-    <p>Ao conectar o YouTube, o app solicita o e-mail da Conta do Google para confirmar a conta autorizada. A YouTube Data API fornece o nome e o identificador do canal para exibir e conferir o destino. O app usa os identificadores do vídeo e da playlist para confirmar a inclusão e evitar duplicatas.</p>
-    <p>O app guarda o token de renovação, o e-mail e os dados do canal na pasta de dados do usuário do sistema. O token de renovação permite solicitar novos tokens de acesso para as publicações que você habilitar. Esses dados ficam no computador que executa o app.</p>
+    <h2>Quais dados o aplicativo acessa</h2>
+    <p>Você pode exportar uma mixagem local sem entrar no Google. O Sleepy Eepy usa os links e títulos das faixas que você adiciona para identificar os arquivos de entrada, mostrar os metadados e gerar o MP3 e o MP4 no seu computador.</p>
+    <ul>
+      <li><strong>Identidade do Google.</strong> Se você escolher Conectar YouTube, o app solicita o endereço de e-mail e a confirmação de que o Google verificou esse endereço. Usa esses dados para conferir a conta autorizada.</li>
+      <li><strong>Canal, vídeos e playlist.</strong> A YouTube Data API retorna o nome e o identificador do canal, o identificador e a visibilidade do vídeo enviado e o identificador do item da playlist. O app usa esses dados para confirmar o canal de destino, verificar se o vídeo está não listado e evitar uma inclusão duplicada.</li>
+      <li><strong>Tokens de acesso.</strong> O Google emite tokens quando você concede acesso. O app usa o token de acesso para chamar a API e o token de renovação para solicitar um novo acesso para futuras publicações. O Sleepy Eepy não recebe sua senha do Google.</li>
+    </ul>
 
-    <h2>Envio de dados a serviços externos</h2>
-    <p>O app se comunica com o Google para autorizar o canal. Quando você ativa a publicação, o app envia o vídeo e seu título ao YouTube e solicita sua inclusão na playlist configurada. A visibilidade solicitada é Não listado. O uso do YouTube segue a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>.</p>
-    <p>Os links de entrada são consultados no YouTube para obter as faixas e seus metadados. O app pode solicitar uma imagem de capa ao Pollinations com um texto genérico. Essa solicitação não inclui dados da Conta do Google, áudios, vídeos ou títulos das faixas. O Sleepy Eepy não vende dados da Conta do Google e não os usa para publicidade.</p>
-    <p>O uso e a transferência a qualquer outro aplicativo de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+    <h2>Como o aplicativo usa e compartilha os dados</h2>
+    <p>Quando você mantém a publicação ativada, o app envia ao YouTube o MP4 gerado e o título do vídeo. O app também envia à API o identificador do vídeo e o identificador da playlist para solicitar a inclusão. Um vídeo não listado pode ser acessado por quem tiver o link, inclusive por quem puder vê-lo na playlist. Você gerencia a visibilidade do vídeo e da playlist no YouTube.</p>
+    <p>Os dados da Conta do Google são usados nas trocas com o Google necessárias para autenticar, renovar ou revogar a autorização e executar as ações acima. O Sleepy Eepy não compartilha esses dados com outros serviços para gerar capas, não os vende e não os usa para publicidade ou treinamento de modelos.</p>
+    <p>O app pode enviar ao Pollinations um dos textos predefinidos sobre paisagens noturnas para tentar gerar uma capa. Esse pedido não inclui dados da Conta do Google, títulos das faixas ou arquivos de áudio ou vídeo. Esta página pública é hospedada pelo GitHub Pages e fica separada do aplicativo local. O site não solicita login nem recebe os dados do canal ou os arquivos criados no app.</p>
+    <p>Consulte a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. O uso e a transferência a qualquer outro aplicativo de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
 
-    <h2>Como remover seus dados</h2>
-    <p>Use <strong>Desconectar YouTube</strong> no Sleepy Eepy para revogar o acesso e apagar a conexão salva. Você também pode revogar o acesso na <a href="https://myaccount.google.com/connections">página de conexões da Conta do Google</a>. Se fizer a revogação pelo Google, pode apagar o arquivo <code>youtube-connection.json</code> na pasta de dados local <code>SleepyEepy</code>. Os arquivos exportados podem ser apagados na pasta de saída do app. Gerencie os vídeos publicados e as playlists no YouTube.</p>
+    <h2>Onde os dados ficam e por quanto tempo</h2>
+    <p>O app guarda o e-mail, o nome e o identificador do canal e o token de renovação na pasta de dados do usuário do Windows, em <code>SleepyEepy/youtube-connection.json</code>. Usa essa conexão enquanto ela estiver salva. O app guarda o token de acesso e os identificadores de publicação em memória durante o uso. O servidor local aceita conexões no endereço de loopback do computador. As chamadas do app às APIs do Google usam HTTPS.</p>
+    <p>Os arquivos temporários do processamento são removidos ao terminar o trabalho. O MP3 e o MP4 exportados ficam na pasta de saída até você removê-los. Os vídeos enviados e as inclusões na playlist permanecem sob controle da conta no YouTube.</p>
+
+    <h2>Como excluir dados e revogar o acesso</h2>
+    <p>Clique em <strong>Desconectar YouTube</strong> no Sleepy Eepy para revogar a autorização e apagar o arquivo de conexão salvo. Você também pode revogar o acesso na <a href="https://myaccount.google.com/connections">página de conexões da Conta do Google</a>. Se fizer a revogação pelo Google, pode remover o arquivo <code>youtube-connection.json</code> para apagar a cópia local. Apague as exportações diretamente na pasta de saída e gerencie os vídeos e as playlists no YouTube Studio.</p>
 
     <h2>Contato</h2>
     <p>Envie dúvidas sobre privacidade pelo <a href="https://github.com/MusicMaster4/MusicMaster4.github.io/issues">canal de suporte do Sleepy Eepy</a>. As mensagens nesse canal são públicas.</p>

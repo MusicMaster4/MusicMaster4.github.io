@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: dark;
   font-family: "Segoe UI", system-ui, sans-serif;
   background: #10151b;
@@ -49,4 +49,7 @@ nav { display: flex; gap: 10px 24px; flex-wrap: wrap; }
 a { color: #a9f4c8; text-underline-offset: .2em; }
 a:hover { color: #d1ffe3; }
 a:focus-visible { outline: 2px solid #a9f4c8; outline-offset: 4px; }
+ul { padding-inline-start: 1.4em; }
+li { margin-block: 12px; color: #bfccc5; line-height: 1.68; }
+li strong { color: #eff6f1; }
 code { overflow-wrap: anywhere; }
